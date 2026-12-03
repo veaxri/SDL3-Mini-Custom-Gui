@@ -1,0 +1,3 @@
+C:/Users/Portiks/Desktop/SDL3 Workspace/out/build/x64-release/CMakeFiles/SDL3Workspace.dir
+C:/Users/Portiks/Desktop/SDL3 Workspace/out/build/x64-release/CMakeFiles/edit_cache.dir
+C:/Users/Portiks/Desktop/SDL3 Workspace/out/build/x64-release/CMakeFiles/rebuild_cache.dir
