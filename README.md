@@ -3,3 +3,8 @@ A custom gui made with C++ and SDL3. This project isn't meant to be used by peop
 
 ## Screenshot
 ![Screenshot](screenshot.png)
+
+## Technologies
+C++
+SDL3
+CMake
