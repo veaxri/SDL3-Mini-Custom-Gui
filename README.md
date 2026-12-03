@@ -5,8 +5,3 @@ What it does is just drawing a text and a triangle but it has custom made titleb
 
 ## Screenshot
 ![Screenshot](screenshot.png)
-
-## Technologies
-C++
-SDL3
-CMake
