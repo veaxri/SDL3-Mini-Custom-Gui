@@ -1,3 +1,21 @@
+# Visual Studio
+.vs/
+
+# Build output
+out/
+build/
+Debug/
+Release/
+x64/
+x86/
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.pdb
+*.lib
+
 # Prerequisites
 *.d
 
